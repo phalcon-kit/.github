@@ -1,18 +1,21 @@
-# Contributing to Zemit
+# Contributing to Phalcon Kit
 
-First off, thanks for taking the time to contribute! 🎉👍
+First off, thanks for taking the time to contribute!
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by the Zemit Code of Conduct. By participating, you are
-expected to uphold this code. Please report unacceptable behavior to [contact@zemit.com](mailto:contact@zemit.com).
+This project and everyone participating in it is governed by the Phalcon Kit
+[Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report
+unacceptable behavior to the community leaders.
 
 ## How Can I Contribute?
 
-Contributions to Zemit are greatly appreciated, whether they be code improvements, bug reports, feature requests,
+Contributions to Phalcon Kit are greatly appreciated, whether they be code improvements, bug reports, feature requests,
 documentation updates, or any other enhancements.
 
 ### Reporting Bugs
+
+Do not report security vulnerabilities in public issues. Follow the [Security Policy](SECURITY.md) instead.
 
 Before creating bug reports, please check the issue list as you might find out that you don't need to create one. If
 you're unable to find an open issue addressing the problem, open a new one. Be sure to include a title and clear
@@ -37,7 +40,11 @@ Provide as much detail and context as possible.
 
 ### Local Development
 
-Zemit can be developed locally. For instructions on how to do this, refer to Local Development.
+Phalcon Kit can be developed locally. To set up an application, follow
+[Getting Started](https://phalcon-kit.github.io/docs/guides/getting-started/). For the checks to run before a pull
+request, see the contributing guide of [Core](https://github.com/phalcon-kit/core/blob/master/CONTRIBUTING.md),
+[App](https://github.com/phalcon-kit/app/blob/master/CONTRIBUTING.md) or
+[Docs](https://github.com/phalcon-kit/docs/blob/main/CONTRIBUTING.md).
 
 ## Style Guide for Git Commit Messages
 
@@ -48,12 +55,12 @@ Zemit can be developed locally. For instructions on how to do this, refer to Loc
 
 ## Community
 
-You can chat with the Zemit team and other community members
-on [Discord](https://discord.zemit.com), [Slack](https://slack.zemit.com),
-or [GitHub Discussions](https://discussions.zemit.com).
+You can talk with the Phalcon Kit team and other community members
+on [GitHub Discussions](https://github.com/orgs/phalcon-kit/discussions).
 
 ## More Information
 
-Zemit Development
-Zemit Roadmap
-Thanks! Zemit Team
+- [Phalcon Kit Documentation](https://phalcon-kit.github.io/docs/)
+- [Phalcon Kit Roadmap](https://github.com/phalcon-kit/core/blob/master/ROADMAP.md)
+
+Thanks! The Phalcon Kit Team

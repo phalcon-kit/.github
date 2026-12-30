@@ -1,37 +1,34 @@
-# Support for Zemit
+# Support for Phalcon Kit
 
-Welcome to the Zemit support page! If you need help, want to report an issue, or have questions about Zemit, here’s how you can get the support you need.
+Welcome to the Phalcon Kit support page! If you need help, want to report an issue, or have questions about Phalcon Kit, here’s how you can get the support you need.
 
 ## Documentation
 
-Before reaching out, please make sure to check our [official documentation](https://docs.zemit.com/). It’s a comprehensive resource and might have the answers you're looking for.
+Before reaching out, please make sure to check our [official documentation](https://phalcon-kit.github.io/docs/). It’s a comprehensive resource and might have the answers you're looking for.
 
 ## How to Get Help
 
-- **Community Discussions**: For general questions or discussions about Zemit, please join our [GitHub Discussions](https://github.com/zemit-cms/zemit/discussions).
-- **Issue Tracker**: If you've found a bug or have a feature request, open an issue using our [issue tracker](https://github.com/zemit-cms/zemit/issues).
-- **Stack Overflow**: Ask questions or find answers on Stack Overflow with the `zemit` or `zemit-cms` tag.
+- **Community Discussions**: For general questions or discussions about Phalcon Kit, please join our [GitHub Discussions](https://github.com/orgs/phalcon-kit/discussions).
+- **Issue Tracker**: If you've found a bug or have a feature request, open an issue in the repository it concerns:
+  - [Core](https://github.com/phalcon-kit/core/issues): the PHP library
+  - [App](https://github.com/phalcon-kit/app/issues): the starter application
+  - [Docs](https://github.com/phalcon-kit/docs/issues): the documentation site
+- **Stack Overflow**: For questions about the Phalcon framework itself, ask or find answers on Stack Overflow with the [`phalcon`](https://stackoverflow.com/questions/tagged/phalcon) tag.
 
-## Real-Time Chat
+## Security
 
-Join our community on chat platforms for real-time discussions:
-- [Discord](https://discord.zemit.com)
-- [Slack](https://slack.zemit.com)
-
-## Email Support
-
-For sensitive issues or specific inquiries, you can reach out to us via email: [contact@zemit.com](mailto:contact@zemit.com).
+Do not report security vulnerabilities in public issues or discussions. Follow our [Security Policy](SECURITY.md) instead.
 
 ## Contributing
 
-Interested in contributing to Zemit? Please read our [Contributing Guide](CONTRIBUTING.md) for information on how you can contribute to the project.
+Interested in contributing to Phalcon Kit? Please read our [Contributing Guide](CONTRIBUTING.md) for information on how you can contribute to the project.
 
 ## Stay Updated
 
-Follow us on [Twitter](https://twitter.zemit.com) for the latest news and updates about Zemit.
+See the [Core releases](https://github.com/phalcon-kit/core/releases) for the latest changes to Phalcon Kit.
 
-Thank you for being a part of the Zemit community!
+Thank you for being a part of the Phalcon Kit community!
 
 ---
 
-The Zemit Team
+The Phalcon Kit Team

@@ -1,6 +1,6 @@
-# Zemit Documentation Style Guide
+# Phalcon Kit Documentation Style Guide
 
-This style guide is intended to maintain consistency, clarity, and quality in the documentation of the Zemit project.
+This style guide is intended to maintain consistency, clarity, and quality in the documentation of the Phalcon Kit project.
 
 ## General Guidelines
 
@@ -54,5 +54,5 @@ This style guide is intended to maintain consistency, clarity, and quality in th
 
 - Regularly review and update the documentation to ensure it remains accurate and relevant.
 
-Remember, the goal of this style guide is to make Zemit's documentation a reliable and valuable resource for all users.
+Remember, the goal of this style guide is to make Phalcon Kit's documentation a reliable and valuable resource for all users.
 Contributions that adhere to these guidelines are greatly appreciated.

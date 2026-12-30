@@ -1,6 +1,6 @@
 ---
 name: Pull Request
-about: Create a pull request to contribute to Zemit CMS
+about: Create a pull request to contribute to Phalcon Kit
 title: ''
 labels: ''
 assignees: ''

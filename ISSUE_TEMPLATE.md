@@ -24,8 +24,9 @@ A clear and concise description of what you expected to happen.
 If applicable, add screenshots to help explain your problem.
 
 **Environment (please complete the following information):**
-- Zemit Version: [e.g., 1.0.0]
-- PHP Version: [e.g., 7.4]
+- Phalcon Kit Version: [e.g., 4.2.0]
+- Phalcon Version: [e.g., 5.25.0]
+- PHP Version: [e.g., 8.5]
 - Browser [e.g., chrome, safari]
 - OS: [e.g., iOS, Windows]
 

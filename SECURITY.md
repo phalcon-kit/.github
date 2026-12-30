@@ -2,28 +2,32 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are currently being supported with security
-updates.
+Only the **4.x** line of Phalcon Kit [Core](https://github.com/phalcon-kit/core/blob/master/SECURITY.md) and
+[App](https://github.com/phalcon-kit/app/blob/master/SECURITY.md) receives security updates. Use the latest tagged 4.x
+release.
 
-| Version | Supported          |
-|---------|--------------------|
-| 1.0.x   | :white_check_mark: |
-| < 1.0   | :x:                |
+| Core and App version | Supported |
+|----------------------|-----------|
+| 4.x                  | Yes       |
+| < 4.0                | No        |
 
 ## Reporting a Vulnerability
 
-The Zemit team takes security bugs seriously. We appreciate your efforts to responsibly disclose your findings and will
+The Phalcon Kit team takes security bugs seriously. We appreciate your efforts to responsibly disclose your findings and will
 make every effort to acknowledge your contributions.
 
 ### How to Report a Security Vulnerability?
 
-If you believe you've found a security vulnerability in Zemit, please follow these steps:
+If you believe you've found a security vulnerability in Phalcon Kit, please follow these steps:
 
-1. **Do Not Publicly Disclose**: Publicly disclosing a vulnerability can put the entire community at risk. Please email
-   your findings to [security@zemit.com](mailto:security@zemit.com).
+1. **Do Not Publicly Disclose**: Publicly disclosing a vulnerability can put the entire community at risk. Do not open
+   a public issue or discussion. Send your findings through the
+   [private vulnerability report form](https://github.com/phalcon-kit/core/security/advisories/new) of the `core`
+   repository, whichever Phalcon Kit repository is affected. You need a GitHub account.
 
 2. **Provide Details**: Include as much information as possible. The more information you provide, the easier it is for
    us to understand and resolve the issue. Details might include:
+    - The affected repository and version
     - The type of issue (e.g., buffer overflow, SQL injection, cross-site scripting, etc.)
     - Full paths of source file(s) related to the manifestation of the issue
     - The location of the affected source code (tag/branch/commit or direct URL)
@@ -32,7 +36,7 @@ If you believe you've found a security vulnerability in Zemit, please follow the
     - Proof-of-concept or exploit code (if possible)
     - Impact of the issue, including how an attacker might exploit the issue
 
-3. **Wait for Acknowledgement**: We will acknowledge your email within 48 hours, and will send a more detailed response
+3. **Wait for Acknowledgement**: We will acknowledge your report within 48 hours, and will send a more detailed response
    within an additional 48 hours indicating the next steps in handling your report.
 
 ### After Reporting
@@ -47,8 +51,8 @@ After you’ve reported a vulnerability, the following will happen:
 Your efforts to responsibly disclose your findings are sincerely appreciated and will be taken into account to
 acknowledge your contributions.
 
-Thank you for helping us keep Zemit and its users safe.
+Thank you for helping us keep Phalcon Kit and its users safe.
 
 ---
 
-The Zemit Security Team
+The Phalcon Kit Security Team

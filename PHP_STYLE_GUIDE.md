@@ -1,6 +1,6 @@
-# Zemit PHP Style Guide
+# Phalcon Kit PHP Style Guide
 
-This style guide outlines the coding conventions for PHP development in the Zemit project.
+This style guide outlines the coding conventions for PHP development in the Phalcon Kit project.
 
 ## General Principles
 
@@ -59,4 +59,4 @@ Adhere to [PHP-FIG](https://www.php-fig.org/) standards, specifically:
 
 ## Code Reviews
 
-All contributions to the Zemit project are subject to code reviews to ensure compliance with this style guide.
+All contributions to the Phalcon Kit project are subject to code reviews to ensure compliance with this style guide.
